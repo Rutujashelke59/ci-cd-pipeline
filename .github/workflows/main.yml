@@ -1,0 +1,9 @@
+name: CI/CD Demo
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Pipeline is working!"
